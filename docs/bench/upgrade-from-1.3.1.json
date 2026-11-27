@@ -1,0 +1,23 @@
+{
+ "old": {
+  "version": "1.3.1",
+  "tools": 31
+ },
+ "after_update_same_token": {
+  "version": "1.3.1",
+  "tools": 31,
+  "has_input_sequence": true,
+  "server_info_tools": 31,
+  "list_version": "ab127523",
+  "input_sequence_ok": true,
+  "search_page1": 10,
+  "search_page2": 20,
+  "search_cursor_continued": true,
+  "no_duplicates": true
+ },
+ "new_connection": {
+  "tools": 31,
+  "same_list": true
+ },
+ "conclusion": "the server sends the full new list to old and new connections; a shorter list in an AI app is that app's own saved copy"
+}

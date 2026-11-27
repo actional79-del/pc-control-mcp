@@ -1,0 +1,60 @@
+{
+  "_comment": "Reference only. The real config/config.json is created on first start (or with `python pcctl.py init`) with fresh random secrets and your own folders. Never put secrets in this file.",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "public_url": "",
+  "tunnel": "none",
+  "tunnel_options": {
+    "cloudflared_path": "cloudflared",
+    "cloudflare_tunnel_name": "",
+    "ngrok_path": "ngrok",
+    "ngrok_domain": ""
+  },
+  "read_only": false,
+  "enable_shell": true,
+  "enable_input": true,
+  "enable_screenshot": true,
+  "allowed_roots": [
+    "%USERPROFILE%\\Documents",
+    "%USERPROFILE%\\Desktop",
+    "%USERPROFILE%\\Downloads"
+  ],
+  "denied_paths": [
+    "%LOCALAPPDATA%\\Microsoft\\Credentials",
+    "%APPDATA%\\Microsoft\\Credentials",
+    "%APPDATA%\\Microsoft\\Protect",
+    "%LOCALAPPDATA%\\Microsoft\\Vault",
+    "%LOCALAPPDATA%\\Google\\Chrome\\User Data",
+    "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data",
+    "%LOCALAPPDATA%\\BraveSoftware",
+    "%APPDATA%\\Mozilla\\Firefox\\Profiles",
+    "%APPDATA%\\gh",
+    "%LOCALAPPDATA%\\ngrok",
+    "%USERPROFILE%\\.config"
+  ],
+  "denied_names": [],
+  "shell": {
+    "default_timeout_sec": 60,
+    "max_timeout_sec": 600,
+    "max_output_chars": 60000,
+    "block_protected_names_in_command": true
+  },
+  "oauth": {
+    "client_id": "<generated on first start>",
+    "client_secret": "<generated on first start>",
+    "allow_dynamic_registration": true,
+    "allowed_redirect_uri_prefixes": [
+      "https://chatgpt.com/",
+      "https://chat.openai.com/",
+      "https://platform.openai.com/"
+    ],
+    "access_token_ttl_sec": 3600,
+    "refresh_token_ttl_sec": 2592000,
+    "approval_max_failures": 5
+  },
+  "local_api_token": "<generated on first start>",
+  "ui": {
+    "language": "auto",
+    "theme": "auto"
+  }
+}

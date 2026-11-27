@@ -1,0 +1,36 @@
+{
+ "steps": {
+  "shortcuts_created": true,
+  "shortcut_points_to_this_copy": true,
+  "first_start_read_only": true,
+  "connect_config_uses_this_copy": true,
+  "refused_before_grant": true,
+  "granted_scoped": true,
+  "search_found_files": true,
+  "window_captured": true,
+  "one_approval_preview": true,
+  "batch_done": true,
+  "report_written": true,
+  "revoked": true,
+  "refused_after_revoke": true,
+  "files_sorted": true,
+  "tmp_recycled": true,
+  "nothing_after_revoke": true
+ },
+ "audit_lines": 25,
+ "video": "docs\\e2e\\e2e-permission-flow.mp4",
+ "frames": 75,
+ "log": [
+  "19:55:28  extracted pc-control-mcp-1.3.2.zip to a new folder; config/ exists before first start: False",
+  "19:55:28  install-shortcuts.ps1 -> 0, created: PC Control MCP (read-only).lnk, PC Control MCP - STOP.lnk, PC Control MCP.lnk",
+  "19:55:34  status window open; mode = read",
+  "19:55:35  Connect an app -> Cursor config: pcctl.py stdio --name Cursor",
+  "19:55:35  AI asks to change files before any permission -> DENIED: the PC is in READ-ONLY mode. Ask the PC owner to all",
+  "19:55:44  granted: mode=scoped folders=['<new folder>\\\\data']",
+  "19:55:44  search_files invoice-* -> 2 found",
+  "19:55:44  take_screenshot of the status window -> 1024x918, source window, 89376 bytes",
+  "19:55:49  batch of 11 operations approved once -> {\n \"done\": 11,\n \"results\": [\n  {\n   \"created\": \"<new folder>\\\\data\\",
+  "19:55:55  after revoke -> DENIED: the PC is in READ-ONLY mode. Ask the PC owner to allow control"
+ ],
+ "passed": true
+}

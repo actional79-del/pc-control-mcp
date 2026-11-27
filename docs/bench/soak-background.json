@@ -1,0 +1,85 @@
+{
+ "cpus": 20,
+ "sample_every_s": 5.0,
+ "window": "closed (background mode)",
+ "zip_sha256": "b85acb3b3c9396a4bf341a433190f59a016f222f71f979cd502ed04a2c6ad427",
+ "phases": [
+  {
+   "phase": "idle",
+   "minutes": 5.0,
+   "samples": 60,
+   "cpu_pct_of_all_cores": {
+    "median": 0.0,
+    "max": 0.08
+   },
+   "memory_mb_all_processes": {
+    "start": 32.5,
+    "end": 32.6,
+    "max": 32.6
+   },
+   "python_memory_mb": {
+    "start": 32.5,
+    "end": 32.6
+   },
+   "private_mb": {
+    "start": 20.6,
+    "end": 20.6,
+    "max": 20.8
+   },
+   "python_private_mb": {
+    "start": 20.6,
+    "end": 20.6,
+    "max": 20.8
+   },
+   "handles": {
+    "start": 241,
+    "end": 240
+   },
+   "processes": 1,
+   "log_growth_kib": 0.0
+  },
+  {
+   "phase": "screenshot every second",
+   "minutes": 5.0,
+   "samples": 50,
+   "cpu_pct_of_all_cores": {
+    "median": 0.26,
+    "max": 0.33
+   },
+   "memory_mb_all_processes": {
+    "start": 49.7,
+    "end": 51.0,
+    "max": 59.3
+   },
+   "python_memory_mb": {
+    "start": 49.7,
+    "end": 51.0
+   },
+   "private_mb": {
+    "start": 21.5,
+    "end": 22.7,
+    "max": 31.7
+   },
+   "python_private_mb": {
+    "start": 21.5,
+    "end": 22.7,
+    "max": 31.7
+   },
+   "handles": {
+    "start": 242,
+    "end": 242
+   },
+   "processes": 1,
+   "log_growth_kib": 193.2,
+   "screenshots": {
+    "n": 300,
+    "median_ms": 96.8,
+    "p95_ms": 132.9,
+    "first_10_median_ms": 97.0,
+    "last_10_median_ms": 105.1,
+    "reply_kib_median": 241.5,
+    "log_bytes_per_request": 659
+   }
+  }
+ ]
+}

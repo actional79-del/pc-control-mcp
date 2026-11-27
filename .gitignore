@@ -1,0 +1,24 @@
+# Local data: secrets, tokens, audit logs. Never commit these.
+config/
+state/
+logs/
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (only for the optional smoke test)
+node_modules/
+package-lock.json
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+dist/
+docs/TEST_RESULTS-*.json.tmp

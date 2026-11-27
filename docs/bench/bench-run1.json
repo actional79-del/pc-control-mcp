@@ -1,0 +1,544 @@
+{
+ "date": "2026-11-26 07:03",
+ "samples": 30,
+ "builds": [
+  {
+   "version": "1.3.0",
+   "tools_http_full": [
+    "clipboard_get",
+    "clipboard_set",
+    "delete_path",
+    "file_batch",
+    "focus_window",
+    "get_file_info",
+    "kill_process",
+    "launch_app",
+    "list_directory",
+    "list_processes",
+    "list_windows",
+    "make_directory",
+    "mouse_click",
+    "mouse_drag",
+    "mouse_move",
+    "mouse_scroll",
+    "open_url",
+    "press_keys",
+    "read_file",
+    "run_powershell",
+    "search_files",
+    "server_info",
+    "system_info",
+    "take_screenshot",
+    "type_text",
+    "ui_action",
+    "ui_inspect",
+    "what_is_at",
+    "window_action",
+    "write_file"
+   ],
+   "http_local": {
+    "server_info": {
+     "n": 30,
+     "median_ms": 14.8,
+     "p95_ms": 27.5,
+     "min_ms": 1.4,
+     "reply_kib": 1.2
+    },
+    "list_directory (46 entries)": {
+     "n": 30,
+     "median_ms": 28.6,
+     "p95_ms": 35.7,
+     "min_ms": 7.9,
+     "reply_kib": 9.9
+    },
+    "search_files known name, max 1": {
+     "n": 30,
+     "median_ms": 29.9,
+     "p95_ms": 38.4,
+     "min_ms": 11.6,
+     "reply_kib": 0.5
+    },
+    "search_files known name, max 8": {
+     "n": 30,
+     "median_ms": 1092.5,
+     "p95_ms": 1208.8,
+     "min_ms": 1047.0,
+     "reply_kib": 0.5
+    },
+    "run_powershell [int](2+3)": {
+     "n": 30,
+     "median_ms": 194.2,
+     "p95_ms": 227.2,
+     "min_ms": 168.9,
+     "reply_kib": 0.4
+    },
+    "screenshot 800": {
+     "n": 30,
+     "median_ms": 60.9,
+     "p95_ms": 86.1,
+     "min_ms": 43.0,
+     "reply_kib": 141.6
+    },
+    "screenshot 1600": {
+     "n": 30,
+     "median_ms": 107.3,
+     "p95_ms": 125.6,
+     "min_ms": 80.9,
+     "reply_kib": 416.0
+    }
+   },
+   "calculator_task": {
+    "runs": [
+     {
+      "ms": 3001,
+      "calls": 10,
+      "shows": "5"
+     },
+     {
+      "ms": 2758,
+      "calls": 10,
+      "shows": "5"
+     },
+     {
+      "ms": 2364,
+      "calls": 9,
+      "shows": "5"
+     },
+     {
+      "ms": 2380,
+      "calls": 9,
+      "shows": "5"
+     },
+     {
+      "ms": 2380,
+      "calls": 9,
+      "shows": "5"
+     }
+    ],
+    "median_ms": 2380,
+    "calls": 10
+   },
+   "tools_stdio_full": [
+    "clipboard_get",
+    "clipboard_set",
+    "delete_path",
+    "file_batch",
+    "focus_window",
+    "get_file_info",
+    "kill_process",
+    "launch_app",
+    "list_directory",
+    "list_processes",
+    "list_windows",
+    "make_directory",
+    "mouse_click",
+    "mouse_drag",
+    "mouse_move",
+    "mouse_scroll",
+    "open_url",
+    "press_keys",
+    "read_file",
+    "run_powershell",
+    "search_files",
+    "server_info",
+    "system_info",
+    "take_screenshot",
+    "type_text",
+    "ui_action",
+    "ui_inspect",
+    "what_is_at",
+    "window_action",
+    "write_file"
+   ],
+   "stdio": {
+    "server_info": {
+     "n": 30,
+     "median_ms": 0.9,
+     "p95_ms": 1.1,
+     "min_ms": 0.6,
+     "reply_kib": 1.2
+    },
+    "list_directory (46 entries)": {
+     "n": 30,
+     "median_ms": 9.0,
+     "p95_ms": 9.7,
+     "min_ms": 7.9,
+     "reply_kib": 9.9
+    },
+    "search_files known name, max 1": {
+     "n": 30,
+     "median_ms": 11.9,
+     "p95_ms": 13.3,
+     "min_ms": 11.3,
+     "reply_kib": 0.5
+    },
+    "search_files known name, max 8": {
+     "n": 30,
+     "median_ms": 1096.3,
+     "p95_ms": 1240.9,
+     "min_ms": 1051.8,
+     "reply_kib": 0.5
+    },
+    "run_powershell [int](2+3)": {
+     "n": 30,
+     "median_ms": 173.0,
+     "p95_ms": 186.1,
+     "min_ms": 158.7,
+     "reply_kib": 0.4
+    },
+    "screenshot 800": {
+     "n": 30,
+     "median_ms": 49.1,
+     "p95_ms": 52.8,
+     "min_ms": 43.8,
+     "reply_kib": 142.0
+    },
+    "screenshot 1600": {
+     "n": 30,
+     "median_ms": 89.8,
+     "p95_ms": 99.0,
+     "min_ms": 78.3,
+     "reply_kib": 414.7
+    }
+   },
+   "tools_stdio_read_only": [
+    "get_file_info",
+    "list_directory",
+    "list_processes",
+    "list_windows",
+    "read_file",
+    "search_files",
+    "server_info",
+    "system_info",
+    "take_screenshot",
+    "ui_inspect",
+    "what_is_at"
+   ]
+  },
+  {
+   "version": "1.3.1",
+   "tools_http_full": [
+    "clipboard_get",
+    "clipboard_set",
+    "delete_path",
+    "file_batch",
+    "focus_window",
+    "get_file_info",
+    "input_sequence",
+    "kill_process",
+    "launch_app",
+    "list_directory",
+    "list_processes",
+    "list_windows",
+    "make_directory",
+    "mouse_click",
+    "mouse_drag",
+    "mouse_move",
+    "mouse_scroll",
+    "open_url",
+    "press_keys",
+    "read_file",
+    "run_powershell",
+    "search_files",
+    "server_info",
+    "system_info",
+    "take_screenshot",
+    "type_text",
+    "ui_action",
+    "ui_inspect",
+    "what_is_at",
+    "window_action",
+    "write_file"
+   ],
+   "http_local": {
+    "server_info": {
+     "n": 30,
+     "median_ms": 2.5,
+     "p95_ms": 23.1,
+     "min_ms": 1.6,
+     "reply_kib": 1.3,
+     "server_median_ms": 1.2
+    },
+    "list_directory (46 entries)": {
+     "n": 30,
+     "median_ms": 10.1,
+     "p95_ms": 35.5,
+     "min_ms": 8.6,
+     "reply_kib": 10.0,
+     "server_median_ms": 8.6
+    },
+    "search_files known name, max 1": {
+     "n": 30,
+     "median_ms": 223.2,
+     "p95_ms": 241.3,
+     "min_ms": 200.8,
+     "reply_kib": 1.6,
+     "server_median_ms": 211.0
+    },
+    "search_files known name, max 8": {
+     "n": 30,
+     "median_ms": 1403.0,
+     "p95_ms": 1790.3,
+     "min_ms": 1340.1,
+     "reply_kib": 1.4,
+     "server_median_ms": 1386.7
+    },
+    "run_powershell [int](2+3)": {
+     "n": 30,
+     "median_ms": 189.6,
+     "p95_ms": 244.8,
+     "min_ms": 157.5,
+     "reply_kib": 0.5,
+     "server_median_ms": 178.2
+    },
+    "screenshot 800": {
+     "n": 30,
+     "median_ms": 58.7,
+     "p95_ms": 91.1,
+     "min_ms": 42.7,
+     "reply_kib": 142.8,
+     "server_median_ms": 49.5
+    },
+    "screenshot 1600": {
+     "n": 30,
+     "median_ms": 107.3,
+     "p95_ms": 127.5,
+     "min_ms": 83.5,
+     "reply_kib": 416.8,
+     "server_median_ms": 93.0
+    },
+    "screenshot preview": {
+     "n": 30,
+     "median_ms": 69.2,
+     "p95_ms": 88.8,
+     "min_ms": 43.8,
+     "reply_kib": 92.1,
+     "server_median_ms": 53.9
+    }
+   },
+   "calculator_task": {
+    "runs": [
+     {
+      "ms": 1795,
+      "calls": 6,
+      "shows": "5"
+     },
+     {
+      "ms": 1441,
+      "calls": 5,
+      "shows": "5"
+     },
+     {
+      "ms": 1473,
+      "calls": 5,
+      "shows": "5"
+     },
+     {
+      "ms": 1742,
+      "calls": 6,
+      "shows": "5"
+     },
+     {
+      "ms": 1459,
+      "calls": 5,
+      "shows": "5"
+     }
+    ],
+    "median_ms": 1473,
+    "calls": 6
+   },
+   "tools_stdio_full": [
+    "clipboard_get",
+    "clipboard_set",
+    "delete_path",
+    "file_batch",
+    "focus_window",
+    "get_file_info",
+    "input_sequence",
+    "kill_process",
+    "launch_app",
+    "list_directory",
+    "list_processes",
+    "list_windows",
+    "make_directory",
+    "mouse_click",
+    "mouse_drag",
+    "mouse_move",
+    "mouse_scroll",
+    "open_url",
+    "press_keys",
+    "read_file",
+    "run_powershell",
+    "search_files",
+    "server_info",
+    "system_info",
+    "take_screenshot",
+    "type_text",
+    "ui_action",
+    "ui_inspect",
+    "what_is_at",
+    "window_action",
+    "write_file"
+   ],
+   "stdio": {
+    "server_info": {
+     "n": 30,
+     "median_ms": 1.0,
+     "p95_ms": 1.2,
+     "min_ms": 0.7,
+     "reply_kib": 1.3,
+     "server_median_ms": 0.8
+    },
+    "list_directory (46 entries)": {
+     "n": 30,
+     "median_ms": 8.9,
+     "p95_ms": 10.0,
+     "min_ms": 8.2,
+     "reply_kib": 10.0,
+     "server_median_ms": 8.5
+    },
+    "search_files known name, max 1": {
+     "n": 30,
+     "median_ms": 203.2,
+     "p95_ms": 217.5,
+     "min_ms": 200.7,
+     "reply_kib": 1.6,
+     "server_median_ms": 202.9
+    },
+    "search_files known name, max 8": {
+     "n": 30,
+     "median_ms": 1391.6,
+     "p95_ms": 1591.0,
+     "min_ms": 1364.6,
+     "reply_kib": 1.4,
+     "server_median_ms": 1391.3
+    },
+    "run_powershell [int](2+3)": {
+     "n": 30,
+     "median_ms": 174.6,
+     "p95_ms": 233.1,
+     "min_ms": 164.9,
+     "reply_kib": 0.5,
+     "server_median_ms": 174.2
+    },
+    "screenshot 800": {
+     "n": 30,
+     "median_ms": 45.3,
+     "p95_ms": 51.2,
+     "min_ms": 40.9,
+     "reply_kib": 140.4,
+     "server_median_ms": 44.5
+    },
+    "screenshot 1600": {
+     "n": 30,
+     "median_ms": 87.6,
+     "p95_ms": 90.3,
+     "min_ms": 77.8,
+     "reply_kib": 407.2,
+     "server_median_ms": 85.6
+    },
+    "screenshot preview": {
+     "n": 30,
+     "median_ms": 50.5,
+     "p95_ms": 56.4,
+     "min_ms": 46.4,
+     "reply_kib": 90.1,
+     "server_median_ms": 49.9
+    }
+   },
+   "tools_stdio_read_only": [
+    "get_file_info",
+    "list_directory",
+    "list_processes",
+    "list_windows",
+    "read_file",
+    "search_files",
+    "server_info",
+    "system_info",
+    "take_screenshot",
+    "ui_inspect",
+    "what_is_at"
+   ]
+  }
+ ],
+ "tunnel": {
+  "version": "1.3.0",
+  "mode": "full",
+  "tools": [
+   "clipboard_get",
+   "clipboard_set",
+   "delete_path",
+   "file_batch",
+   "focus_window",
+   "get_file_info",
+   "kill_process",
+   "launch_app",
+   "list_directory",
+   "list_processes",
+   "list_windows",
+   "make_directory",
+   "mouse_click",
+   "mouse_drag",
+   "mouse_move",
+   "mouse_scroll",
+   "open_url",
+   "press_keys",
+   "read_file",
+   "run_powershell",
+   "search_files",
+   "server_info",
+   "system_info",
+   "take_screenshot",
+   "type_text",
+   "ui_action",
+   "ui_inspect",
+   "what_is_at",
+   "window_action",
+   "write_file"
+  ],
+  "tunnel": {
+   "server_info": {
+    "n": 30,
+    "median_ms": 210.5,
+    "p95_ms": 228.9,
+    "min_ms": 192.2,
+    "reply_kib": 1.3
+   },
+   "list_directory (46 entries)": {
+    "n": 30,
+    "median_ms": 226.4,
+    "p95_ms": 243.1,
+    "min_ms": 203.4,
+    "reply_kib": 11.3
+   },
+   "search_files known name, max 1": {
+    "n": 30,
+    "median_ms": 214.4,
+    "p95_ms": 234.3,
+    "min_ms": 199.5,
+    "reply_kib": 0.5
+   },
+   "search_files known name, max 8": {
+    "n": 30,
+    "median_ms": 25375.1,
+    "p95_ms": 45956.0,
+    "min_ms": 25026.4,
+    "reply_kib": 0.5
+   },
+   "screenshot 800": {
+    "n": 30,
+    "median_ms": 414.7,
+    "p95_ms": 529.9,
+    "min_ms": 387.2,
+    "reply_kib": 135.5
+   },
+   "screenshot 1600": {
+    "n": 30,
+    "median_ms": 538.5,
+    "p95_ms": 1025.2,
+    "min_ms": 470.0,
+    "reply_kib": 394.4
+   }
+  }
+ }
+}

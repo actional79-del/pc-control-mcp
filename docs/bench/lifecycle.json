@@ -1,0 +1,18 @@
+{
+ "baseline_execution_state": "0x0",
+ "awake_held_after_grant_s": 5.0,
+ "mode_after_restart": "full",
+ "awake_held_after_restart_s": 0.0,
+ "mode_after_end": "read",
+ "change_after_end_refused": true,
+ "nothing_created": true,
+ "awake_released_after_end_s": 2.0,
+ "awake_held_before_sequence_s": 5.0,
+ "revoke_mid_sequence": {
+  "last_completed_step": 1,
+  "stopped": "control was revoked by the user",
+  "keys_step_not_done": true
+ },
+ "awake_released_after_revoke_s": 4.0,
+ "ok": true
+}

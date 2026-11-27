@@ -1,0 +1,1577 @@
+{
+ "date": "2026-11-26 21:31",
+ "runs": 30,
+ "chatgpt_seconds_per_request_assumed": 2.5,
+ "builds": [
+  {
+   "version": "1.3.1",
+   "tasks": {
+    "find_file": {
+     "runs": [
+      {
+       "ms": 2834,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2717,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2731,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2744,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2914,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2784,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2734,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2774,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2725,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2731,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2750,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2759,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2757,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2708,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2789,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2708,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2712,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2682,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2832,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2719,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2728,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2771,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2737,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2695,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2704,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2761,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2737,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2728,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2746,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 2722,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 2735.5,
+     "p95_ms": 2834,
+     "requests": 1.0,
+     "requests_max": 1,
+     "image_kib": 0.0,
+     "estimated_chatgpt_s": 5.2
+    },
+    "read_2_pages": {
+     "runs": [
+      {
+       "ms": 26,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 27,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 38,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 22,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 46,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 30,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 20,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 6,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 21,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 49,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 38,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 6,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 4,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 35,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 31,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 34,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 62,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 9,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 6,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 41,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 62,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 42,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 20,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 32,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 33,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 9,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 6,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 26.5,
+     "p95_ms": 62,
+     "requests": 2.0,
+     "requests_max": 2,
+     "image_kib": 0.0,
+     "estimated_chatgpt_s": 5.0
+    },
+    "calculator": {
+     "runs": [
+      {
+       "ms": 1914,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1448,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1403,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1420,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1210,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1211,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1175,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1403,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1189,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1421,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1448,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1152,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1204,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1179,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1463,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1446,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1166,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1418,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1448,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1215,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1165,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1439,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1451,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1183,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1420,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1162,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1442,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1459,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1169,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1159,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 1403.0,
+     "p95_ms": 1463,
+     "requests": 5.0,
+     "requests_max": 5,
+     "image_kib": 13.0,
+     "estimated_chatgpt_s": 13.9
+    },
+    "option": {
+     "runs": [
+      {
+       "ms": 2793,
+       "requests": 10,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1533,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1546,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1535,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1599,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1535,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1561,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1570,
+       "requests": 6,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1588,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1502,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1589,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1524,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1568,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1550,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1450,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1556,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1565,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1564,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1509,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1534,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1516,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1556,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1535,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1544,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1552,
+       "requests": 6,
+       "image_kib": 7.9,
+       "ok": true
+      },
+      {
+       "ms": 1545,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1569,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1572,
+       "requests": 6,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1594,
+       "requests": 6,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1516,
+       "requests": 6,
+       "image_kib": 8.2,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 1551.0,
+     "p95_ms": 1599,
+     "requests": 6.0,
+     "requests_max": 10,
+     "image_kib": 8.1,
+     "estimated_chatgpt_s": 16.6
+    }
+   }
+  },
+  {
+   "version": "1.3.2",
+   "tasks": {
+    "find_file": {
+     "runs": [
+      {
+       "ms": 978,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 958,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 977,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 933,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 951,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 957,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 931,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 963,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 977,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 979,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 942,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 939,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 942,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 971,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 962,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 931,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 928,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 947,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 951,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 957,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 939,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 943,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 954,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 973,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 959,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 938,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 945,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 949,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 950,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 935,
+       "requests": 1,
+       "image_kib": 0.0,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 950.5,
+     "p95_ms": 978,
+     "requests": 1.0,
+     "requests_max": 1,
+     "image_kib": 0.0,
+     "estimated_chatgpt_s": 3.5
+    },
+    "read_2_pages": {
+     "runs": [
+      {
+       "ms": 46,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 33,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 21,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 25,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 66,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 8,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 36,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 61,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 31,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 40,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 19,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 5,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 42,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 31,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 33,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 20,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 32,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 61,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 37,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 9,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 44,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 30,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 47,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 51,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 63,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 30,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      },
+      {
+       "ms": 33,
+       "requests": 2,
+       "image_kib": 0.0,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 32.5,
+     "p95_ms": 63,
+     "requests": 2.0,
+     "requests_max": 2,
+     "image_kib": 0.0,
+     "estimated_chatgpt_s": 5.0
+    },
+    "calculator": {
+     "runs": [
+      {
+       "ms": 1431,
+       "requests": 4,
+       "image_kib": 12.7,
+       "ok": true
+      },
+      {
+       "ms": 1178,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1148,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1452,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1187,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1160,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1184,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1186,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1429,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1437,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1157,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1165,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1173,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1448,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1184,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1439,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1200,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1163,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1441,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1188,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1409,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1477,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1184,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1457,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1454,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1406,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1191,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1157,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1181,
+       "requests": 4,
+       "image_kib": 13.0,
+       "ok": true
+      },
+      {
+       "ms": 1478,
+       "requests": 5,
+       "image_kib": 13.0,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 1189.5,
+     "p95_ms": 1477,
+     "requests": 4.0,
+     "requests_max": 5,
+     "image_kib": 13.0,
+     "estimated_chatgpt_s": 11.2
+    },
+    "option": {
+     "runs": [
+      {
+       "ms": 1524,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1488,
+       "requests": 5,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1501,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1511,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1531,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1511,
+       "requests": 5,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1514,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1538,
+       "requests": 5,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1487,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1550,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1490,
+       "requests": 5,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1515,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1529,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1525,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1543,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1503,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1515,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1531,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1471,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1579,
+       "requests": 5,
+       "image_kib": 8.2,
+       "ok": true
+      },
+      {
+       "ms": 1578,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1521,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1506,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1509,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1516,
+       "requests": 5,
+       "image_kib": 8.0,
+       "ok": true
+      },
+      {
+       "ms": 1524,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1571,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1547,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1575,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      },
+      {
+       "ms": 1554,
+       "requests": 5,
+       "image_kib": 8.1,
+       "ok": true
+      }
+     ],
+     "n": 30,
+     "ok": "30/30",
+     "median_ms": 1522.5,
+     "p95_ms": 1578,
+     "requests": 5.0,
+     "requests_max": 5,
+     "image_kib": 8.1,
+     "estimated_chatgpt_s": 14.0
+    }
+   }
+  }
+ ],
+ "tunnel": {
+  "one request (server_info)": {
+   "n": 30,
+   "median_ms": 254,
+   "p95_ms": 320,
+   "reply_kib": 3.3
+  },
+  "find the app shortcut on the real Desktop (search_files)": {
+   "n": 30,
+   "median_ms": 2280,
+   "p95_ms": 2543,
+   "reply_kib": 1.6
+  },
+  "window picture, preview (take_screenshot)": {
+   "n": 30,
+   "median_ms": 431,
+   "p95_ms": 758,
+   "reply_kib": 90.1
+  },
+  "_server": {
+   "version": "1.3.2",
+   "mode": "full"
+  }
+ }
+}

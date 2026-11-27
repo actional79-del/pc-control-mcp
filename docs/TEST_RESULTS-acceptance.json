@@ -1,0 +1,34 @@
+{
+ "desktop_app_controls": {
+  "ok": true,
+  "note": "WinForms: set text, toggle, click by name; 'Send' blocked until approved"
+ },
+ "browser": {
+  "ok": true,
+  "note": "Edge: field + button by name; click at a position on a page button (delivered via ui-automation)"
+ },
+ "graphic_window": {
+  "ok": true,
+  "note": "canvas exposes 3 automation node(s); screenshot + mouse click works"
+ },
+ "same_title_windows": {
+  "ok": true,
+  "note": "title is ambiguous -> refused; hwnd targets the right one; wrong hwnd -> cancelled"
+ },
+ "window_changed_before_click": {
+  "ok": true,
+  "note": "screenshot -> another window moves in -> click cancelled, nothing clicked"
+ },
+ "emergency_key_during_drag": {
+  "ok": true,
+  "note": "stopped in 32 ms; button released; next request refused"
+ },
+ "user_takeover": {
+  "ok": true,
+  "note": "moving the mouse during a drag cancels it and releases the button"
+ },
+ "secure_desktop_check": {
+  "ok": true,
+  "note": "normal desktop detected; lock screen / UAC simulated in unit tests"
+ }
+}
